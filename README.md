@@ -10,10 +10,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Evelyn Vitória Caetano Maestre
+- Matricula: 898742
+- Proposta de projeto escolhida: Coleções e itens
+- Breve descrição sobre seu projeto:  Uma plataforma onde colecionadores de vinis podem fazer trocas e vendas de seus itens, além de criarem um acervo para expor sua coleção e se conectar com mais colecionadores.
 
 
 ## Print do(s) wireframe(s) criado
